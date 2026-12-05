@@ -1,0 +1,4 @@
+# PhoneGun: mark the phone guns as light guns for Batocera.
+# Same keys as Batocera's own virtual gun rules (Retro Shooter Lightgun, Gun4ir, "* calibrated"),
+# plus NEED_CROSS (no sights on a phone, so draw a crosshair) and NEED_BORDERS (the gun border the camera locks onto; four colours while PhoneGun runs).
+SUBSYSTEM=="input", KERNEL=="event*", ACTION=="add", ATTRS{name}=="PhoneGun P[1-4]", MODE="0666", ENV{ID_INPUT_JOYSTICK}="0", ENV{ID_INPUT_GUN}="1", ENV{ID_INPUT_GUN_NEED_CROSS}="1", ENV{ID_INPUT_GUN_NEED_BORDERS}="1", ENV{ID_INPUT_KEYBOARD}="0", ENV{ID_INPUT_KEY}="0", ENV{ID_INPUT_MOUSE}="1"

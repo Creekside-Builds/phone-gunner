@@ -1,0 +1,12 @@
+# made on each box at first start; never commit
+cert.pem
+key.pem
+*.pem
+# runtime + debug
+snaps/
+settings_before_start
+settings_before_start.tmp
+*.orig
+*.orig.version
+*.phonegun_tmp
+__pycache__/
