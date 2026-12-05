@@ -4,6 +4,8 @@
 
 Phone Gunner ("PhoneGun" in the files and commands) turns your phone into a light gun on Batocera. No app, no extra hardware. The phone opens a web page served by your Batocera box and aims with its camera (gyro fills in between frames). Batocera sees it as a real light gun. 1–2 players tested; 3–4 players are experimental.
 
+![The Phone Gunner page on a phone: camera view of the TV with its four-colour border found, FIRE on the right, RELOAD and PEDAL on the left](docs/screenshot.jpg)
+
 Made by Creekside Builds. Free and open source (MIT). If it brings you some fun, you can buy us a coffee: *(link coming)*.
 
 ## What you need
@@ -46,6 +48,13 @@ Stop it with `bash /userdata/system/phonegun/phonegun.sh stop`. PhoneGun only ru
 - **Real light guns plugged in?** In our Wii test, Batocera gave them the first player slots, and the phones became the next players. That's handy for adding players 3–4. To play with phones as players 1–2, unplug or switch off the real guns first.
 - **iPhone:** untested and may not work (Safari can refuse the self-signed certificate).
 - This is a hobby project, shared as-is. Bug reports are welcome (include `/userdata/system/logs/phonegun.log`); fixes come when we have time.
+
+## Roadmap
+- **Multi-camera aim (next).** Use the phone's ultrawide camera to keep the whole border in view up close or at the screen edges, the main camera for precision, and switch between them automatically.
+- PS2 Time Crisis games and PS2 2-player, out of "in progress".
+- 3–4 players, out of "experimental".
+- iPhone (Safari and the self-signed certificate).
+- Testing on newer Batocera versions.
 
 ## What PhoneGun changes, and how to undo it
 - **On start:**
