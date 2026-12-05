@@ -43,6 +43,7 @@ Stop it with `bash /userdata/system/phonegun/phonegun.sh stop`. PhoneGun only ru
   - PS2 Time Crisis games (PCSX2 needs a "calibration shot"; PhoneGun sends one while those games run);
   - PS2 2-player;
   - 3–4 players.
+- **Real light guns plugged in?** Batocera gives them the first player slots, and the phones become the next players. That's handy for adding players 3–4. To play with phones as players 1–2, unplug or switch off the real guns first.
 - **iPhone:** untested and may not work (Safari can refuse the self-signed certificate).
 - This is a hobby project, shared as-is. Bug reports are welcome (include `/userdata/system/logs/phonegun.log`); fixes come when we have time.
 
